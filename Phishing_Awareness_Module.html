@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phishing Awareness Training — CodeAlpha Task 2</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:900px;margin:30px auto;padding:0 18px;line-height:1.55;color:#202b38;background:#f5f7fa}
+header,section{background:white;padding:22px;border-radius:12px;margin:16px 0;box-shadow:0 2px 8px #0001}
+h1,h2{color:#184069}button{padding:10px 16px;border:0;border-radius:7px;background:#184069;color:white;cursor:pointer}
+label{display:block;margin:10px 0} .answer{margin-top:12px;font-weight:bold}
+</style></head><body>
+<header><h1>Phishing Awareness Training</h1><p><b>CodeAlpha Cyber Security Internship — Task 2</b></p>
+<p>Learn to recognize phishing emails and fake websites, understand social engineering, and respond safely.</p></header>
+<section><h2>1. What is phishing?</h2><p>Phishing is a social-engineering attempt in which someone pretends to be trusted to trick you into sharing credentials or financial information, or opening a harmful link or attachment. It can arrive by email, SMS, phone, messaging apps, or social media.</p></section>
+<section><h2>2. Email warning signs</h2><ul><li>Unexpected requests for passwords, OTPs, payments, or personal information.</li><li>Urgent threats, fear, secrecy, or pressure to act immediately.</li><li>Sender address does not match the claimed organization.</li><li>Unexpected attachments, odd wording, or links whose destination differs from their displayed text.</li><li>Requests to bypass normal approval processes.</li></ul><p>Verify using a separate trusted channel. A single clue does not automatically prove a message is fraudulent.</p></section>
+<section><h2>3. Fake website checks</h2><ul><li>Read the exact domain carefully; watch for misspellings and extra words.</li><li>Do not trust logos or professional design alone.</li><li>HTTPS/padlock encrypts the connection; it does not prove the site is genuine.</li><li>Open the official app or type a known address yourself instead of following an unexpected link.</li></ul></section>
+<section><h2>4. Social engineering tactics</h2><ul><li><b>Authority:</b> impersonating a manager, bank, or IT support.</li><li><b>Urgency/fear:</b> threatening account closure or penalties.</li><li><b>Reward/curiosity:</b> fake prizes, refunds, or invoices.</li><li><b>Pretexting:</b> inventing a believable story to obtain information.</li><li><b>Baiting:</b> tempting someone with a download or free item.</li></ul></section>
+<section><h2>5. Best practices</h2><ul><li>Pause; do not act under pressure.</li><li>Verify the request through a known phone number, official app, or saved bookmark.</li><li>Never share passwords, OTPs, PINs, or recovery codes.</li><li>Do not open unexpected attachments or enable macros.</li><li>Use unique passwords and multi-factor authentication.</li><li>Report suspicious messages to your organization or service provider.</li></ul></section>
+<section><h2>6. What if you clicked?</h2><ol><li>Stop interacting with the page/message.</li><li>From a trusted device, change the affected password and any reused password.</li><li>Contact your bank immediately if financial details or payment information were shared.</li><li>Report the incident and preserve relevant details.</li><li>Run a security scan and follow your organization's incident process.</li></ol></section>
+<section><h2>7. Practice scenarios</h2><p><b>Scenario A:</b> An unexpected SMS says, “Your parcel is on hold. Pay ₹25 now.” Do not click. Check tracking through the courier’s official app/site.</p><p><b>Scenario B:</b> An apparent senior manager requests an urgent confidential payment. Verify using a known number and the normal approval workflow.</p></section>
+<section><h2>8. Interactive knowledge quiz</h2>
+<form id="quiz">
+<p><b>Q1.</b> A message says your account will close in 10 minutes unless you sign in using its link.</p>
+<label><input type="radio" name="q1" value="a"> A. Click immediately</label><label><input type="radio" name="q1" value="b"> B. Open the official app/site independently</label><label><input type="radio" name="q1" value="c"> C. Reply with your password</label>
+<p><b>Q2.</b> Does HTTPS prove that a website is genuine?</p>
+<label><input type="radio" name="q2" value="a"> A. Yes</label><label><input type="radio" name="q2" value="b"> B. No</label>
+<p><b>Q3.</b> A caller asks for your OTP to secure your account. What should you do?</p>
+<label><input type="radio" name="q3" value="a"> A. Share it</label><label><input type="radio" name="q3" value="b"> B. Refuse and contact the organization through a trusted channel</label>
+<button type="button" onclick="grade()">Check answers</button><p id="result" class="answer" aria-live="polite"></p>
+</form></section>
+<section><h2>References</h2><ul><li><a href="https://www.cisa.gov/secure-our-world/recognize-and-report-phishing" target="_blank" rel="noopener">CISA — Recognize and Report Phishing</a></li><li><a href="https://consumer.ftc.gov/articles/how-recognize-and-avoid-phishing-scams" target="_blank" rel="noopener">FTC — How to Recognize and Avoid Phishing Scams</a></li><li><a href="https://safety.google/" target="_blank" rel="noopener">Google Safety Center</a></li></ul><p><small>All examples are fictional training examples. Never test phishing by sending deceptive messages to real people.</small></p></section>
+<script>
+function grade(){const key={q1:"b",q2:"b",q3:"b"};let score=0;for(const q in key){const v=document.querySelector('input[name="'+q+'"]:checked');if(v&&v.value===key[q])score++;}
+document.getElementById("result").textContent="Your score: "+score+"/3. Correct answers: Q1-B, Q2-B, Q3-B. Review the explanations in the training sections."; }
+</script></body></html>
